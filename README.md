@@ -2,6 +2,12 @@
 
 [![npm](https://img.shields.io/npm/v/@coinbase/wallet-sdk.svg)](https://www.npmjs.com/package/@coinbase/wallet-sdk)
 
+> ⚠️ **Fork notice**  
+> This repository is a fork of the official Coinbase Wallet SDK.  
+>  
+> - Upstream repository: https://github.com/coinbase/coinbase-wallet-sdk  
+> - Official documentation: https://docs.cdp.coinbase.com/coinbase-wallet/coinbase-wallet-sdk/
+
 ## Coinbase Wallet SDK allows dapps to connect to Coinbase Wallet
 
 1. [Coinbase Smart Wallet](https://keys.coinbase.com/onboarding)
